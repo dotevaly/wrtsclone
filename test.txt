@@ -1,0 +1,5 @@
+cat = a small furry pet that meows
+dog = a loyal pet that barks
+bird = an animal with wings that flies
+fish = a pet that swims in water
+frog = a green animal that jumps and croaks
